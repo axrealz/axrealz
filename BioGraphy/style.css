@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    background-color: bisque;
+}
+
+
+.container{
+
+    text-align: center;
+}
+h1{
+    padding-top: 30px;
+    background-color: skyblue;
+    margin: 0;
+}
+h3{
+    margin: 0;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.name{
+    font-weight: bold;
+    font-size: 30px;
+    color: blue;
+}
+
+.education{
+    text-align: left;
+    margin-top: 0;
+
+
+}
+.hobbies{
+    text-align: left;
+    margin-top: 0;
+
+
+}
+.info-section{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
